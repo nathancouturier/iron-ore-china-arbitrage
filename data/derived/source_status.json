@@ -4,70 +4,70 @@
    "ok": true,
    "detail": {
     "PIORECRUSDM": "ok 417 rows to 2026-09-01",
-    "DEXCHUS": "ok 11961 rows to 2026-11-06",
-    "DCOILBRENTEU": "ok 10301 rows to 2026-11-11",
-    "SOFR": "ok 2249 rows to 2026-11-13",
-    "DFF": "ok 26433 rows to 2026-11-12",
+    "DEXCHUS": "ok 11966 rows to 2026-11-13",
+    "DCOILBRENTEU": "ok 10305 rows to 2026-11-17",
+    "SOFR": "ok 2254 rows to 2026-11-20",
+    "DFF": "ok 26440 rows to 2026-11-19",
     "CPIAUCSL": "ok 958 rows to 2026-10-01"
    },
-   "seconds": 0.5
+   "seconds": 0.6
   },
   "worldbank": {
    "ok": true,
    "detail": {
     "pinksheet": "ok 802 rows to 2026-10-01"
    },
-   "seconds": 0.7
+   "seconds": 0.5
   },
   "eastmoney": {
    "ok": true,
    "detail": {
-    "bci": "ok 6907 rows 1999-04-30 to 2026-11-16",
-    "bdi": "ok 9587 rows 1988-10-19 to 2026-11-16"
+    "bci": "ok 6914 rows 1999-04-30 to 2026-11-23",
+    "bdi": "ok 9594 rows 1988-10-19 to 2026-11-23"
    },
-   "seconds": 74.0
+   "seconds": 43.2
   },
   "safe": {
    "ok": true,
    "detail": {
-    "safe_central_parity": "ok 3366 rows to 2026-11-16, 0 errors"
+    "safe_central_parity": "ok 3371 rows to 2026-11-23, 0 errors"
    },
-   "seconds": 24.7
+   "seconds": 23.3
   },
   "gacc": {
    "ok": true,
    "detail": {
     "gacc_imports": "ok 22 periods to 2026-10, 0 errors"
    },
-   "seconds": 40.9
+   "seconds": 36.4
   },
   "wits": {
    "ok": true,
    "detail": {
     "wits_imports": "ok 3 years to 2025, 0 errors"
    },
-   "seconds": 7.5
+   "seconds": 6.5
   },
   "sina": {
    "ok": true,
    "detail": {
-    "sina": "136 contracts available, 0 errors"
+    "sina": "139 contracts available, 0 errors"
    },
-   "seconds": 101.8
+   "seconds": 99.4
   },
   "shfe": {
    "ok": true,
    "detail": {
-    "shfe": "fetched 28, cached 0, nontrading 4, errors 0"
+    "shfe": "fetched 32, cached 0, nontrading 0, errors 0"
    },
-   "seconds": 25.6
+   "seconds": 30.2
   },
   "sgx": {
    "ok": true,
    "detail": {
     "sgx": "fetched 11, cached 0, missing 12"
    },
-   "seconds": 18.7
+   "seconds": 16.9
   }
  },
  "ingest_mode": "incremental"
