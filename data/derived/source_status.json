@@ -4,70 +4,70 @@
    "ok": true,
    "detail": {
     "PIORECRUSDM": "ok 417 rows to 2026-09-01",
-    "DEXCHUS": "ok 11966 rows to 2026-11-13",
-    "DCOILBRENTEU": "ok 10305 rows to 2026-11-17",
-    "SOFR": "ok 2254 rows to 2026-11-20",
-    "DFF": "ok 26440 rows to 2026-11-19",
+    "DEXCHUS": "ok 11971 rows to 2026-11-20",
+    "DCOILBRENTEU": "ok 10310 rows to 2026-11-24",
+    "SOFR": "ok 2259 rows to 2026-11-27",
+    "DFF": "ok 26447 rows to 2026-11-26",
     "CPIAUCSL": "ok 958 rows to 2026-10-01"
    },
-   "seconds": 0.6
+   "seconds": 1.3
   },
   "worldbank": {
    "ok": true,
    "detail": {
     "pinksheet": "ok 802 rows to 2026-10-01"
    },
-   "seconds": 0.5
+   "seconds": 0.6
   },
   "eastmoney": {
    "ok": true,
    "detail": {
-    "bci": "ok 6914 rows 1999-04-30 to 2026-11-23",
-    "bdi": "ok 9594 rows 1988-10-19 to 2026-11-23"
+    "bci": "ok 6921 rows 1999-04-30 to 2026-11-30",
+    "bdi": "ok 9601 rows 1988-10-19 to 2026-11-30"
    },
-   "seconds": 43.2
+   "seconds": 33.5
   },
   "safe": {
    "ok": true,
    "detail": {
-    "safe_central_parity": "ok 3371 rows to 2026-11-23, 0 errors"
+    "safe_central_parity": "ok 3376 rows to 2026-11-30, 0 errors"
    },
-   "seconds": 23.3
+   "seconds": 22.8
   },
   "gacc": {
    "ok": true,
    "detail": {
     "gacc_imports": "ok 22 periods to 2026-10, 0 errors"
    },
-   "seconds": 36.4
+   "seconds": 34.7
   },
   "wits": {
    "ok": true,
    "detail": {
     "wits_imports": "ok 3 years to 2025, 0 errors"
    },
-   "seconds": 6.5
+   "seconds": 7.9
   },
   "sina": {
    "ok": true,
    "detail": {
-    "sina": "139 contracts available, 0 errors"
+    "sina": "140 contracts available, 0 errors"
    },
-   "seconds": 99.4
+   "seconds": 91.1
   },
   "shfe": {
    "ok": true,
    "detail": {
     "shfe": "fetched 32, cached 0, nontrading 0, errors 0"
    },
-   "seconds": 30.2
+   "seconds": 24.9
   },
   "sgx": {
    "ok": true,
    "detail": {
     "sgx": "fetched 11, cached 0, missing 12"
    },
-   "seconds": 16.9
+   "seconds": 15.0
   }
  },
  "ingest_mode": "incremental"

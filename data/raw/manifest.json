@@ -381,9 +381,9 @@
  },
  "eastmoney/bci.json": {
   "source_url": "https://datacenter-web.eastmoney.com/api/data/v1/get",
-  "retrieved_at": "2026-11-23T18:07:03Z",
-  "sha256": "94a99295c2ea41f709e86515f1d7d20590084d559e5ade8b21296c32102e7c94",
-  "bytes": 448958,
+  "retrieved_at": "2026-11-30T19:11:03Z",
+  "sha256": "a79abe3ce8f6fa0979c8b834f949c928040770bdc57f587c5ecafde0112eb6d1",
+  "bytes": 449413,
   "redistributed": false,
   "params": {
    "sortColumns": "REPORT_DATE",
@@ -398,9 +398,9 @@
  },
  "eastmoney/bdi.json": {
   "source_url": "https://datacenter-web.eastmoney.com/api/data/v1/get",
-  "retrieved_at": "2026-11-23T18:07:28Z",
-  "sha256": "c8e9928a259459c57ae5b6e1f7c5b4a83bb44366d7ec284d695e15075a1138db",
-  "bytes": 621923,
+  "retrieved_at": "2026-11-30T19:11:22Z",
+  "sha256": "518a3e2accdf99803ce6d4bee0114b8a34ed09170c81a0f4853e621810e2fbb7",
+  "bytes": 622378,
   "redistributed": false,
   "params": {
    "sortColumns": "REPORT_DATE",
@@ -415,7 +415,7 @@
  },
  "fred/CPIAUCSL.csv": {
   "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL",
-  "retrieved_at": "2026-11-23T18:06:44Z",
+  "retrieved_at": "2026-11-30T19:10:48Z",
   "sha256": "c9be2d4909ffd28d91f07df5d113151b0fe7ba602144ee6fd453d3bc8426efde",
   "bytes": 17782,
   "redistributed": true,
@@ -423,31 +423,31 @@
  },
  "fred/DCOILBRENTEU.csv": {
   "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU",
-  "retrieved_at": "2026-11-23T18:06:44Z",
-  "sha256": "aa587e1c6edc32b9e3cdfe2dd332245c9d1076868d5735909b1f1644b325eb85",
-  "bytes": 170533,
+  "retrieved_at": "2026-11-30T19:10:47Z",
+  "sha256": "0dacd2bc58608f9c27d6fc0bc1484750380ff8632a0906d912235453a26cbedf",
+  "bytes": 170618,
   "redistributed": true,
   "note": "Brent crude oil spot, USD/bbl, daily (EIA)"
  },
  "fred/DEXCHUS.csv": {
   "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXCHUS",
-  "retrieved_at": "2026-11-23T18:06:44Z",
-  "sha256": "44b90301458c1ed7db41d4b6e3c755a69927a7f121123b9c6baf8d916d953127",
-  "bytes": 212311,
+  "retrieved_at": "2026-11-30T19:10:47Z",
+  "sha256": "538cbb997b0b84dabe7275cf5394fcda4efcf03593d8b8df817056e0b98cd53d",
+  "bytes": 212401,
   "redistributed": true,
   "note": "China / U.S. FX rate, CNY per USD, daily noon buying rate (H.10)"
  },
  "fred/DFF.csv": {
   "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF",
-  "retrieved_at": "2026-11-23T18:06:44Z",
-  "sha256": "e47260100132973332229881b5d9906448f0209a2986bfdf1e1dc86500a18ec0",
-  "bytes": 424875,
+  "retrieved_at": "2026-11-30T19:10:47Z",
+  "sha256": "d191eba86b01e9c278bd83dc703aeb5a78672e57eb73fb7bcc3d2fd7b9b62db4",
+  "bytes": 424987,
   "redistributed": true,
   "note": "Effective federal funds rate, percent, daily (Federal Reserve)"
  },
  "fred/PIORECRUSDM.csv": {
   "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PIORECRUSDM",
-  "retrieved_at": "2026-11-23T18:06:44Z",
+  "retrieved_at": "2026-11-30T19:10:47Z",
   "sha256": "f38a3680b70db78a88f69c051316818b553661a5a9a75dc80edccb2ca9a03ecf",
   "bytes": 12248,
   "redistributed": true,
@@ -455,9 +455,9 @@
  },
  "fred/SOFR.csv": {
   "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR",
-  "retrieved_at": "2026-11-23T18:06:44Z",
-  "sha256": "ad841a7d73a88656c15b60869aeb2de400f8fe9fd94ec7cc8023f6a5587affca",
-  "bytes": 35698,
+  "retrieved_at": "2026-11-30T19:10:47Z",
+  "sha256": "ab187641758e4f63b8221e0648fff39605b89aba86ad542a1056291ed6228be9",
+  "bytes": 35774,
   "redistributed": true,
   "note": "Secured Overnight Financing Rate, percent, daily (NY Fed)"
  },
@@ -519,7 +519,7 @@
  },
  "gacc/index_2025.html": {
   "source_url": "http://english.customs.gov.cn/statics/report/monthly2025.html",
-  "retrieved_at": "2026-11-23T18:07:53Z",
+  "retrieved_at": "2026-11-30T19:11:46Z",
   "sha256": "14f6fc765cd0f223c0c34f66077150f53a6eabfde52235fb207d231d72947f4c",
   "bytes": 40286,
   "redistributed": false,
@@ -527,7 +527,7 @@
  },
  "gacc/index_2026.html": {
   "source_url": "http://english.customs.gov.cn/statics/report/monthly.html",
-  "retrieved_at": "2026-11-23T18:08:11Z",
+  "retrieved_at": "2026-11-30T19:12:03Z",
   "sha256": "77544821165be4109c501ee0fad48f65bc5f4c30de71d4370332ba2d63cc6acf",
   "bytes": 35703,
   "redistributed": false,
@@ -559,7 +559,7 @@
  },
  "gacc/p6_2026-10.html": {
   "source_url": "http://english.customs.gov.cn/Statics/85cbe49c-31c8-498b-8394-8528daea0a73.html",
-  "retrieved_at": "2026-11-23T18:08:27Z",
+  "retrieved_at": "2026-11-30T19:12:18Z",
   "sha256": "5303115b66829f4d4ca71626e3156721b3c93d585612823ec132334bff238290",
   "bytes": 42190,
   "redistributed": false,
@@ -583,7 +583,7 @@
  },
  "gacc/prelim_index_2026.html": {
   "source_url": "http://english.customs.gov.cn/statics/report/preliminary.html",
-  "retrieved_at": "2026-11-23T18:08:25Z",
+  "retrieved_at": "2026-11-30T19:12:17Z",
   "sha256": "f9a1456b3ef5e87249a158486e714047fb8e5d3098e735951269cd0c0de30073",
   "bytes": 28729,
   "redistributed": false,
@@ -1239,7 +1239,7 @@
  },
  "gacc/t14_2025-01.html": {
   "source_url": "http://english.customs.gov.cn/Statics/2788fd3a-8af4-4e87-b61f-fdba22f7c831.html",
-  "retrieved_at": "2026-11-23T18:07:54Z",
+  "retrieved_at": "2026-11-30T19:11:47Z",
   "sha256": "415725e121fb24290823770b6ad1547a8b9d8e3e434f5233156d0cbb7969001c",
   "bytes": 251917,
   "redistributed": false,
@@ -1247,7 +1247,7 @@
  },
  "gacc/t14_2025-02.html": {
   "source_url": "http://english.customs.gov.cn/Statics/113e0622-eb9c-463a-8ca8-035e88f32f76.html",
-  "retrieved_at": "2026-11-23T18:07:56Z",
+  "retrieved_at": "2026-11-30T19:11:48Z",
   "sha256": "e80fec8e6ae40129d718493d4e569a20cf0e84815196026f9482454a6aa1c8d0",
   "bytes": 251915,
   "redistributed": false,
@@ -1255,7 +1255,7 @@
  },
  "gacc/t14_2025-03.html": {
   "source_url": "http://english.customs.gov.cn/Statics/3341a51d-979f-400b-88a0-c55b58201b09.html",
-  "retrieved_at": "2026-11-23T18:07:57Z",
+  "retrieved_at": "2026-11-30T19:11:50Z",
   "sha256": "b9e146a5aa236ad0e75bd10a479b9589d69c91e825d2f5ec67172b4ce0e8fa71",
   "bytes": 252065,
   "redistributed": false,
@@ -1263,7 +1263,7 @@
  },
  "gacc/t14_2025-04.html": {
   "source_url": "http://english.customs.gov.cn/Statics/0a3eb106-4465-4b6d-8b99-864289b0b088.html",
-  "retrieved_at": "2026-11-23T18:07:59Z",
+  "retrieved_at": "2026-11-30T19:11:51Z",
   "sha256": "f9b4a76f8c38b18f042caafe32b710559ae258648c011aa6010ba30900c9d71e",
   "bytes": 252120,
   "redistributed": false,
@@ -1271,7 +1271,7 @@
  },
  "gacc/t14_2025-05.html": {
   "source_url": "http://english.customs.gov.cn/Statics/4654ed9a-040c-4575-9a7a-ac10a020bb2a.html",
-  "retrieved_at": "2026-11-23T18:08:00Z",
+  "retrieved_at": "2026-11-30T19:11:52Z",
   "sha256": "37a52d0c4d0f3eac2c31cfa59a0ebb4502513e717e018099d16fb8911e511442",
   "bytes": 252154,
   "redistributed": false,
@@ -1279,7 +1279,7 @@
  },
  "gacc/t14_2025-06.html": {
   "source_url": "http://english.customs.gov.cn/Statics/546cbce8-9275-4842-9b53-ddc3a31892ae.html",
-  "retrieved_at": "2026-11-23T18:08:02Z",
+  "retrieved_at": "2026-11-30T19:11:54Z",
   "sha256": "2b4279c6632e37142e86f8367f03d6be91fb75820e5c3a16131473863f53429e",
   "bytes": 252214,
   "redistributed": false,
@@ -1287,7 +1287,7 @@
  },
  "gacc/t14_2025-07.html": {
   "source_url": "http://english.customs.gov.cn/Statics/9b78753e-680d-46de-80fa-905c70151989.html",
-  "retrieved_at": "2026-11-23T18:08:03Z",
+  "retrieved_at": "2026-11-30T19:11:55Z",
   "sha256": "f6f561ad57f8b67d630aeaca1db7f66505a00286e40717f88f5f945f712a7cd6",
   "bytes": 252233,
   "redistributed": false,
@@ -1295,7 +1295,7 @@
  },
  "gacc/t14_2025-08.html": {
   "source_url": "http://english.customs.gov.cn/Statics/27f7821a-8460-4854-b78f-a437948ca16d.html",
-  "retrieved_at": "2026-11-23T18:08:04Z",
+  "retrieved_at": "2026-11-30T19:11:57Z",
   "sha256": "4d257acd15b72662b98ec5429a111d7ed1ae101634be473065d6a0e519646de6",
   "bytes": 252244,
   "redistributed": false,
@@ -1303,7 +1303,7 @@
  },
  "gacc/t14_2025-09.html": {
   "source_url": "http://english.customs.gov.cn/Statics/0bde2885-0bce-47fe-8d1a-2000a153ffcc.html",
-  "retrieved_at": "2026-11-23T18:08:06Z",
+  "retrieved_at": "2026-11-30T19:11:58Z",
   "sha256": "781de07c7e19c821a6691250ee7710049b2e397df2d17c571689ba2f34005d22",
   "bytes": 252239,
   "redistributed": false,
@@ -1311,7 +1311,7 @@
  },
  "gacc/t14_2025-10.html": {
   "source_url": "http://english.customs.gov.cn/Statics/1cb2e30e-cdad-44ba-8eab-5b8d1a62e193.html",
-  "retrieved_at": "2026-11-23T18:08:07Z",
+  "retrieved_at": "2026-11-30T19:12:00Z",
   "sha256": "0124d5f8e6aba6ce409228d65c47d73a82966e66214d7bd93601dd6a8ed5d94d",
   "bytes": 252263,
   "redistributed": false,
@@ -1319,7 +1319,7 @@
  },
  "gacc/t14_2025-11.html": {
   "source_url": "http://english.customs.gov.cn/Statics/875a01f9-11d8-41be-9da0-f2473de7f3ef.html",
-  "retrieved_at": "2026-11-23T18:08:09Z",
+  "retrieved_at": "2026-11-30T19:12:01Z",
   "sha256": "b9f1666ee9db9aad5f1c06f40f95cf2f1d78b5345d6f5df84bc639103bf0cbd1",
   "bytes": 252267,
   "redistributed": false,
@@ -1327,7 +1327,7 @@
  },
  "gacc/t14_2025-12.html": {
   "source_url": "http://english.customs.gov.cn/Statics/c8c25c56-74ff-42fe-83de-272b15d79f45.html",
-  "retrieved_at": "2026-11-23T18:08:10Z",
+  "retrieved_at": "2026-11-30T19:12:02Z",
   "sha256": "90774942cdc99a4c1252aa51b480924591a723a6d2a649403ee026d6924a421a",
   "bytes": 252280,
   "redistributed": false,
@@ -1335,7 +1335,7 @@
  },
  "gacc/t14_2026-01.html": {
   "source_url": "http://english.customs.gov.cn/Statics/93b3ac7a-57ec-41e5-9ecf-ac5b90e70ad3.html",
-  "retrieved_at": "2026-11-23T18:08:13Z",
+  "retrieved_at": "2026-11-30T19:12:05Z",
   "sha256": "60597df4ca1181e80abb0115144e622bdce919ffcf30ac8dc1cf79109f397e77",
   "bytes": 103218,
   "redistributed": false,
@@ -1343,7 +1343,7 @@
  },
  "gacc/t14_2026-02.html": {
   "source_url": "http://english.customs.gov.cn/Statics/010f42a9-0e59-4a1e-a9c3-0445d4261b5c.html",
-  "retrieved_at": "2026-11-23T18:08:14Z",
+  "retrieved_at": "2026-11-30T19:12:06Z",
   "sha256": "16f8f28b44eb3c5dbfe5a32e9900ea3755fb04640b0828cc73f7cc6f33e841fd",
   "bytes": 129069,
   "redistributed": false,
@@ -1351,7 +1351,7 @@
  },
  "gacc/t14_2026-03.html": {
   "source_url": "http://english.customs.gov.cn/Statics/5c7d3091-1ebb-4614-ab63-db474b16ad14.html",
-  "retrieved_at": "2026-11-23T18:08:16Z",
+  "retrieved_at": "2026-11-30T19:12:08Z",
   "sha256": "705c6f4f03a262dc42271c5def45a2452d3758d5806f60daf26d587f073b3dbe",
   "bytes": 129124,
   "redistributed": false,
@@ -1359,7 +1359,7 @@
  },
  "gacc/t14_2026-04.html": {
   "source_url": "http://english.customs.gov.cn/Statics/8a5a4748-f96f-4252-8a68-cfd3e8e0dbc4.html",
-  "retrieved_at": "2026-11-23T18:08:17Z",
+  "retrieved_at": "2026-11-30T19:12:09Z",
   "sha256": "52885887606fbf029ce6056ee72cd2e1cdf531fd7daf1b701aebf12b7635412b",
   "bytes": 255741,
   "redistributed": false,
@@ -1367,7 +1367,7 @@
  },
  "gacc/t14_2026-05.html": {
   "source_url": "http://english.customs.gov.cn/Statics/66af1275-fa63-4fcb-82f9-d2e9770a8e6b.html",
-  "retrieved_at": "2026-11-23T18:08:18Z",
+  "retrieved_at": "2026-11-30T19:12:10Z",
   "sha256": "4e7c403a5a03204240187bd3bea10ec49aa1cd54244881a529bb08aa795dd3ea",
   "bytes": 128535,
   "redistributed": false,
@@ -1375,7 +1375,7 @@
  },
  "gacc/t14_2026-06.html": {
   "source_url": "http://english.customs.gov.cn/Statics/e8a76dfa-0cd3-44ba-ac42-239109c0c283.html",
-  "retrieved_at": "2026-11-23T18:08:20Z",
+  "retrieved_at": "2026-11-30T19:12:12Z",
   "sha256": "fe99c006eefd9f4790f0358840ffb1d46746bea741aa6203344f42d5f025bb9b",
   "bytes": 124007,
   "redistributed": false,
@@ -1383,7 +1383,7 @@
  },
  "gacc/t14_2026-07.html": {
   "source_url": "http://english.customs.gov.cn/Statics/e50833c5-2b72-43c7-9b7a-46f8ed6bbb60.html",
-  "retrieved_at": "2026-11-23T18:08:21Z",
+  "retrieved_at": "2026-11-30T19:12:13Z",
   "sha256": "6a786ff3007b0b7fca67c2b52e526429e11a518436fe09ffdfaef8fb7f1c0516",
   "bytes": 124052,
   "redistributed": false,
@@ -1391,7 +1391,7 @@
  },
  "gacc/t14_2026-08.html": {
   "source_url": "http://english.customs.gov.cn/Statics/4b78370a-cd59-4e25-b483-5ef203143664.html",
-  "retrieved_at": "2026-11-23T18:08:23Z",
+  "retrieved_at": "2026-11-30T19:12:14Z",
   "sha256": "36bf056f1be9a74b4c995c8aaa5eb2888feae3d8110f07b6264e8e40491770c7",
   "bytes": 124072,
   "redistributed": false,
@@ -1399,7 +1399,7 @@
  },
  "gacc/t14_2026-09.html": {
   "source_url": "http://english.customs.gov.cn/Statics/34406857-c7a7-478a-bf26-8f7f4b64c635.html",
-  "retrieved_at": "2026-11-23T18:08:24Z",
+  "retrieved_at": "2026-11-30T19:12:15Z",
   "sha256": "4ac740afb5112ce530d928e2061a448271e1bbea46994cefb508c6d756f9c608",
   "bytes": 124097,
   "redistributed": false,
@@ -1407,7 +1407,7 @@
  },
  "safe/central_parity_2013.html": {
   "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
-  "retrieved_at": "2026-11-23T18:07:30Z",
+  "retrieved_at": "2026-11-30T19:11:23Z",
   "sha256": "72a45a059a80a1a3e01e43f3815909139918a85473817d6ef6b12251b9a4175d",
   "bytes": 592279,
   "redistributed": false,
@@ -1419,7 +1419,7 @@
  },
  "safe/central_parity_2014.html": {
   "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
-  "retrieved_at": "2026-11-23T18:07:31Z",
+  "retrieved_at": "2026-11-30T19:11:25Z",
   "sha256": "db074b696d21d0355e7cfc0ba8d714020deec6f9deab95e6974bd491b01886be",
   "bytes": 613219,
   "redistributed": false,
@@ -1431,7 +1431,7 @@
  },
  "safe/central_parity_2015.html": {
   "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
-  "retrieved_at": "2026-11-23T18:07:33Z",
+  "retrieved_at": "2026-11-30T19:11:26Z",
   "sha256": "980d88fb4a3b4a38625bbb611c97b85c906f16e781b0bd5f6586bc1671862224",
   "bytes": 612090,
   "redistributed": false,
@@ -1443,7 +1443,7 @@
  },
  "safe/central_parity_2016.html": {
   "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
-  "retrieved_at": "2026-11-23T18:07:34Z",
+  "retrieved_at": "2026-11-30T19:11:28Z",
   "sha256": "05d1369c5783e75932a7221aca4b13c1d8eb5d0d4998b6b5c4bbbf98d83ecbd2",
   "bytes": 615655,
   "redistributed": false,
@@ -1455,7 +1455,7 @@
  },
  "safe/central_parity_2017.html": {
   "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
-  "retrieved_at": "2026-11-23T18:07:36Z",
+  "retrieved_at": "2026-11-30T19:11:29Z",
   "sha256": "96f9eba03f55664c296fae8343f66221efa347fb8c9e07e12223e774817e1731",
   "bytes": 626431,
   "redistributed": false,
@@ -1467,7 +1467,7 @@
  },
  "safe/central_parity_2018.html": {
   "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
-  "retrieved_at": "2026-11-23T18:07:38Z",
+  "retrieved_at": "2026-11-30T19:11:31Z",
   "sha256": "13f4ca041c1f8384569aa0c372a0d08824f04f4b6ec0f585c8f013740509ec1f",
   "bytes": 624936,
   "redistributed": false,
@@ -1479,7 +1479,7 @@
  },
  "safe/central_parity_2019.html": {
   "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
-  "retrieved_at": "2026-11-23T18:07:39Z",
+  "retrieved_at": "2026-11-30T19:11:32Z",
   "sha256": "08969a2e2d3f7b2e64dbd70e23e3cbd3359b07932db644ec65556eafe7be9980",
   "bytes": 627593,
   "redistributed": false,
@@ -1491,7 +1491,7 @@
  },
  "safe/central_parity_2020.html": {
   "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
-  "retrieved_at": "2026-11-23T18:07:41Z",
+  "retrieved_at": "2026-11-30T19:11:34Z",
   "sha256": "250f52949a909a8d773faa2c3c25b296e2bfca521efc3d54432362c631764d00",
   "bytes": 625300,
   "redistributed": false,
@@ -1503,7 +1503,7 @@
  },
  "safe/central_parity_2021.html": {
   "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
-  "retrieved_at": "2026-11-23T18:07:42Z",
+  "retrieved_at": "2026-11-30T19:11:36Z",
   "sha256": "d2127800c1a00e57012980183b6bfe80204959bc12a7ea5b540afb6f21d573fb",
   "bytes": 625597,
   "redistributed": false,
@@ -1515,7 +1515,7 @@
  },
  "safe/central_parity_2022.html": {
   "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
-  "retrieved_at": "2026-11-23T18:07:44Z",
+  "retrieved_at": "2026-11-30T19:11:37Z",
   "sha256": "00e208f428a409d9983464c33af89fd26d7ce3b9b49ddc172876484954008901",
   "bytes": 623134,
   "redistributed": false,
@@ -1527,7 +1527,7 @@
  },
  "safe/central_parity_2023.html": {
   "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
-  "retrieved_at": "2026-11-23T18:07:46Z",
+  "retrieved_at": "2026-11-30T19:11:39Z",
   "sha256": "bb00a647af3b04ea17b17eb784d86c2b94cfff17a40e1c44603e1b838ede2448",
   "bytes": 623075,
   "redistributed": false,
@@ -1539,7 +1539,7 @@
  },
  "safe/central_parity_2024.html": {
   "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
-  "retrieved_at": "2026-11-23T18:07:47Z",
+  "retrieved_at": "2026-11-30T19:11:40Z",
   "sha256": "c32b271c7b74077d9f4af309c32b3c389d493a281f1a55a03109430c3147899d",
   "bytes": 626745,
   "redistributed": false,
@@ -1551,7 +1551,7 @@
  },
  "safe/central_parity_2025.html": {
   "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
-  "retrieved_at": "2026-11-23T18:07:49Z",
+  "retrieved_at": "2026-11-30T19:11:42Z",
   "sha256": "5ea3e9fd308dd344716b8fdabfd35f51e33019346d5d5ac29124362aaeb299d6",
   "bytes": 626713,
   "redistributed": false,
@@ -1563,13 +1563,13 @@
  },
  "safe/central_parity_2026.html": {
   "source_url": "https://www.safe.gov.cn/AppStructured/hlw/RMBQuery.do",
-  "retrieved_at": "2026-11-23T18:07:50Z",
-  "sha256": "b4c7ad9564699aebaa0abaf1d73c66864a749298def7e879b79fab9c5c293e96",
-  "bytes": 553335,
+  "retrieved_at": "2026-11-30T19:11:43Z",
+  "sha256": "6a1f12b5208119fb0cdd00ab070d68ecbec81ba521a2482830a25b9d7c4c453e",
+  "bytes": 566002,
   "redistributed": false,
   "params": {
    "startDate": "2026-01-01",
-   "endDate": "2026-11-23"
+   "endDate": "2026-11-30"
   },
   "note": "PBoC central parity via SAFE"
  },
@@ -21399,44 +21399,79 @@
  },
  "sgx/zip/7642.zip": {
   "source_url": "https://links.sgx.com/1.0.0/derivatives-daily/7642/FUTURE.zip",
-  "retrieved_at": "2026-11-23T18:11:01Z",
+  "retrieved_at": "2026-11-30T19:14:38Z",
   "sha256": "cdc0ff440b6d25317d29264e4e9fdcdd31b66afc4257903ca830a6f873b358ab",
   "bytes": 24845,
   "redistributed": false
  },
  "sgx/zip/7643.zip": {
   "source_url": "https://links.sgx.com/1.0.0/derivatives-daily/7643/FUTURE.zip",
-  "retrieved_at": "2026-11-23T18:11:01Z",
-  "sha256": "70902f246efdf9d5bb293db2e940e9906a1a14810f7f93ec8dcab14d3603109c",
-  "bytes": 27892,
+  "retrieved_at": "2026-11-30T19:14:38Z",
+  "sha256": "d7ce763f3c80b0d9d4d2dd8adbdef7100d7a8469a2f252181e26496917df6daf",
+  "bytes": 24914,
   "redistributed": false
  },
  "sgx/zip/7644.zip": {
   "source_url": "https://links.sgx.com/1.0.0/derivatives-daily/7644/FUTURE.zip",
-  "retrieved_at": "2026-11-23T18:11:01Z",
-  "sha256": "84958e91e17f5d15fc8e9350cc4dd363543559396f6c69c23177cd52329abc48",
-  "bytes": 27851,
+  "retrieved_at": "2026-11-30T19:14:38Z",
+  "sha256": "13864888ad94c98bab358775491a9b731a694cc3b3ff5c98859d1fef3f21e62e",
+  "bytes": 24871,
   "redistributed": false
  },
  "sgx/zip/7645.zip": {
   "source_url": "https://links.sgx.com/1.0.0/derivatives-daily/7645/FUTURE.zip",
-  "retrieved_at": "2026-11-23T18:11:01Z",
-  "sha256": "9830a83adf367054c5c8f646b1e96aa1fa2eaf52ad57a1f22d18bc85ed46fb71",
-  "bytes": 27741,
+  "retrieved_at": "2026-11-30T19:14:38Z",
+  "sha256": "5e9b80a062d07a21755055bfb383080aea7b87a2a6cba664e2f746860faa0c7d",
+  "bytes": 24783,
   "redistributed": false
  },
  "sgx/zip/7646.zip": {
   "source_url": "https://links.sgx.com/1.0.0/derivatives-daily/7646/FUTURE.zip",
-  "retrieved_at": "2026-11-23T18:11:01Z",
-  "sha256": "e2cc94e086563a405400d52011c54cad454088d713cf0c8f77286b75ff2085bf",
-  "bytes": 27674,
+  "retrieved_at": "2026-11-30T19:14:38Z",
+  "sha256": "e34830e78f053303383c10984fa48c2c6a8b4836acafe44a349cac2bf35e7f0a",
+  "bytes": 24722,
   "redistributed": false
  },
  "sgx/zip/7647.zip": {
   "source_url": "https://links.sgx.com/1.0.0/derivatives-daily/7647/FUTURE.zip",
-  "retrieved_at": "2026-11-23T18:11:01Z",
-  "sha256": "2336916f24c3830fda6d1cfa0b88ef9b93a4715eb3d0dee6fe92503652a8bbdb",
-  "bytes": 27819,
+  "retrieved_at": "2026-11-30T19:14:38Z",
+  "sha256": "7cc1b29d153c4fc1b44964b27a13ecb022a56c0409374d66abf0ba532c108115",
+  "bytes": 24849,
+  "redistributed": false
+ },
+ "sgx/zip/7648.zip": {
+  "source_url": "https://links.sgx.com/1.0.0/derivatives-daily/7648/FUTURE.zip",
+  "retrieved_at": "2026-11-30T19:14:38Z",
+  "sha256": "42f955c8e40461bc576c0f660ee6ba9dbf0fd79eb94d8259fe5837b365cb2f68",
+  "bytes": 27621,
+  "redistributed": false
+ },
+ "sgx/zip/7649.zip": {
+  "source_url": "https://links.sgx.com/1.0.0/derivatives-daily/7649/FUTURE.zip",
+  "retrieved_at": "2026-11-30T19:14:38Z",
+  "sha256": "58bd5453a484c4a6a83a8480963eed2ba32e01bfb708d7d62a9068e2a7ae676f",
+  "bytes": 27835,
+  "redistributed": false
+ },
+ "sgx/zip/7650.zip": {
+  "source_url": "https://links.sgx.com/1.0.0/derivatives-daily/7650/FUTURE.zip",
+  "retrieved_at": "2026-11-30T19:14:38Z",
+  "sha256": "6c4382b9991cd1b2ca4b3a582f8cda1073f7a105d8e568a784dd0a3b6d2efdd1",
+  "bytes": 27762,
+  "redistributed": false
+ },
+ "sgx/zip/7651.zip": {
+  "source_url": "https://links.sgx.com/1.0.0/derivatives-daily/7651/FUTURE.zip",
+  "retrieved_at": "2026-11-30T19:14:38Z",
+  "sha256": "1f370e2326e579a17692cdb302184a524d2eaa18af1a116fc68bfaae9cb1acbb",
+  "bytes": 27725,
+  "redistributed": false
+ },
+ "sgx/zip/7652.zip": {
+  "source_url": "https://links.sgx.com/1.0.0/derivatives-daily/7652/FUTURE.zip",
+  "retrieved_at": "2026-11-30T19:14:38Z",
+  "sha256": "646a0e28e2c85ff5fc2865c71e2b7a6295e7b7fc0771a1075afc0d146044d008",
+  "bytes": 27728,
   "redistributed": false
  },
  "shfe/2013/kx20131018.dat.gz": {
@@ -43610,198 +43645,233 @@
  },
  "shfe/2026/kx20261016.dat.gz": {
   "source_url": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261016.dat",
-  "retrieved_at": "2026-11-23T18:10:44Z",
-  "sha256": "3c4a8e4d51319f30d54f77aa244cb498753c466bd01e68c24b4fbde7df27e782",
+  "retrieved_at": "2026-11-30T19:14:23Z",
+  "sha256": "eafa550eb3f96ea8f81982ec2f5553851b7558426b2f14087f8a25acce85ea1d",
   "bytes": 16329,
   "redistributed": false
  },
  "shfe/2026/kx20261019.dat.gz": {
   "source_url": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261019.dat",
-  "retrieved_at": "2026-11-23T18:10:44Z",
-  "sha256": "705a6931c1ca0090c048be77367aed7991032532db1f69230cde44e3ce8e6b57",
+  "retrieved_at": "2026-11-30T19:14:23Z",
+  "sha256": "23e94f6904796e4ed6c618b84ede7501e5f50c65ad4bd86e6a61825ccda4e2d8",
   "bytes": 16129,
   "redistributed": false
  },
  "shfe/2026/kx20261020.dat.gz": {
   "source_url": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261020.dat",
-  "retrieved_at": "2026-11-23T18:10:44Z",
-  "sha256": "d7e6b1486c2386f2b53a8abb6e92e99eedd26237e57fb8788429f838e34106aa",
+  "retrieved_at": "2026-11-30T19:14:23Z",
+  "sha256": "d11b6b22cd6bce3c965fb6c393bad67cac409ccf223546b4ffdbee58212a7b84",
   "bytes": 16058,
   "redistributed": false
  },
  "shfe/2026/kx20261021.dat.gz": {
   "source_url": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261021.dat",
-  "retrieved_at": "2026-11-23T18:10:44Z",
-  "sha256": "c0243218e0c142c7ed259d1f18a169847c2d3f103fdefb6aa13e02bf58f97851",
+  "retrieved_at": "2026-11-30T19:14:23Z",
+  "sha256": "0416956f78850cc6cd829cb9b753a904b0ed05e4ae177b54dc08628145f18db8",
   "bytes": 16205,
   "redistributed": false
  },
  "shfe/2026/kx20261022.dat.gz": {
   "source_url": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261022.dat",
-  "retrieved_at": "2026-11-23T18:10:44Z",
-  "sha256": "23852980f10eb1aef4b673c41db63aa5b932367b61ff3f9768c4d6a33bd4f8d5",
+  "retrieved_at": "2026-11-30T19:14:23Z",
+  "sha256": "5fa60a1b9703e7094e1523d48adfbf92c85bfd15d4457cd8ceea530b4851009c",
   "bytes": 16382,
   "redistributed": false
  },
  "shfe/2026/kx20261023.dat.gz": {
   "source_url": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261023.dat",
-  "retrieved_at": "2026-11-23T18:10:44Z",
-  "sha256": "04c06139b82c03383e3e2e81b7979cf5d733a72496ab8e0563602caa51021ee7",
+  "retrieved_at": "2026-11-30T19:14:23Z",
+  "sha256": "20c1938ea78c89a0b5827d0ec84c17280b77c4c763d44649c589586d65e72b8d",
   "bytes": 16227,
   "redistributed": false
  },
  "shfe/2026/kx20261026.dat.gz": {
   "source_url": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261026.dat",
-  "retrieved_at": "2026-11-23T18:10:44Z",
-  "sha256": "adcf7da4dede309056ea4adc32a4057aef4e2dc06e99681169e68905d26d9c5f",
+  "retrieved_at": "2026-11-30T19:14:23Z",
+  "sha256": "0f74f430511ee397e2e202e5095d4ecd042cb8a2329f424ffe118f31caa809b0",
   "bytes": 16422,
   "redistributed": false
  },
  "shfe/2026/kx20261027.dat.gz": {
   "source_url": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261027.dat",
-  "retrieved_at": "2026-11-23T18:10:44Z",
-  "sha256": "d2ea326e2ab10175aab42d6ad40e3daa467e87b0206f19e8abbc71d3cdd66bbe",
+  "retrieved_at": "2026-11-30T19:14:23Z",
+  "sha256": "f49ba885a66c25570a7bffb9f2712ac44caad0668b4c8761b2017084deb41bf5",
   "bytes": 16383,
   "redistributed": false
  },
  "shfe/2026/kx20261028.dat.gz": {
   "source_url": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261028.dat",
-  "retrieved_at": "2026-11-23T18:10:44Z",
-  "sha256": "553bd79df9e9b48cc1c6ef2570ba6f1a52db51053e63d6666c87969b1ac9fe76",
+  "retrieved_at": "2026-11-30T19:14:23Z",
+  "sha256": "9a72e718013e0e0ea63882d3f671797bec660412cf4e552e43b70e336581dc33",
   "bytes": 16423,
   "redistributed": false
  },
  "shfe/2026/kx20261029.dat.gz": {
   "source_url": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261029.dat",
-  "retrieved_at": "2026-11-23T18:10:44Z",
-  "sha256": "16a823b32248d9d2d280b1df0d50ebda7a33c62073c114b6aee4481e348d20d2",
+  "retrieved_at": "2026-11-30T19:14:23Z",
+  "sha256": "e90451037a2b20767aec74c5a888391afb28e99abbefbf0b786092d45001432f",
   "bytes": 16524,
   "redistributed": false
  },
  "shfe/2026/kx20261030.dat.gz": {
   "source_url": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261030.dat",
-  "retrieved_at": "2026-11-23T18:10:44Z",
-  "sha256": "e4cb6059767cdd65fbded974ecbbee5e5ab9e726256fa68f60eabc387fe0a858",
+  "retrieved_at": "2026-11-30T19:14:23Z",
+  "sha256": "cf456d5de71bfacf44df50b6052ec869fdc55b8a1d39944f70e6abf1c06aa9eb",
   "bytes": 16578,
   "redistributed": false
  },
  "shfe/2026/kx20261102.dat.gz": {
   "source_url": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261102.dat",
-  "retrieved_at": "2026-11-23T18:10:44Z",
-  "sha256": "756c426b90e69c0daf8ec617c2286f03a5928ee650393cc8f5fd8ed03a2cabd5",
+  "retrieved_at": "2026-11-30T19:14:23Z",
+  "sha256": "c8dd5509d3947aa7d5870dc04d6d2e9d739ef52c4e9a3e27c524aaf2b3cfcaaa",
   "bytes": 16516,
   "redistributed": false
  },
  "shfe/2026/kx20261103.dat.gz": {
   "source_url": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261103.dat",
-  "retrieved_at": "2026-11-23T18:10:44Z",
-  "sha256": "98ad87d397cbb97527514bc49c6816c03f62e7409c1e7eabd38432438b589a84",
+  "retrieved_at": "2026-11-30T19:14:23Z",
+  "sha256": "a483c76e8357dfccb84b3b11b3d08cf1ddbf2aa4e3f4885e58ccfefda2cd7a24",
   "bytes": 16643,
   "redistributed": false
  },
  "shfe/2026/kx20261104.dat.gz": {
   "source_url": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261104.dat",
-  "retrieved_at": "2026-11-23T18:10:44Z",
-  "sha256": "1d77700e88fce48ef87d9d35427e52a12e3c4410829dc36a3f4fac9661195f63",
+  "retrieved_at": "2026-11-30T19:14:23Z",
+  "sha256": "6a1afa66b28b16d7e2cfdbc84b7c212e99133441331785dbaab093f9cd386a25",
   "bytes": 16360,
   "redistributed": false
  },
  "shfe/2026/kx20261105.dat.gz": {
   "source_url": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261105.dat",
-  "retrieved_at": "2026-11-23T18:10:44Z",
-  "sha256": "f80e10b4dcae5b683fbbebd4e839b20d4e09d2392d875d2178c8d41aef401935",
+  "retrieved_at": "2026-11-30T19:14:23Z",
+  "sha256": "a81182b18ec578a206b815f2c44a966407823ddbf609304abebc090bab87d39e",
   "bytes": 16361,
   "redistributed": false
  },
  "shfe/2026/kx20261106.dat.gz": {
   "source_url": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261106.dat",
-  "retrieved_at": "2026-11-23T18:10:44Z",
-  "sha256": "c89ab47d237df586f0d16d03ebd134f2d12fc160c6f89bf6618b45d18f7fe07c",
+  "retrieved_at": "2026-11-30T19:14:23Z",
+  "sha256": "38b484387c9d479d8e78015b33894f7604739f87b8839a10e2da3f5d7caae4f3",
   "bytes": 16368,
   "redistributed": false
  },
  "shfe/2026/kx20261109.dat.gz": {
   "source_url": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261109.dat",
-  "retrieved_at": "2026-11-23T18:10:44Z",
-  "sha256": "5521fba69a1024099aeb6687e456f3d0cf1f7398e6eecc96f10c3d3ce09bd54c",
+  "retrieved_at": "2026-11-30T19:14:23Z",
+  "sha256": "66f93fee1c74e5aba75fbbbb8eeb8ddbf3476dfe0ff3521dfacc6d5903843e9b",
   "bytes": 16374,
   "redistributed": false
  },
  "shfe/2026/kx20261110.dat.gz": {
   "source_url": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261110.dat",
-  "retrieved_at": "2026-11-23T18:10:44Z",
-  "sha256": "e44e626e99610b77029e8baec2c41246144a169fe3a00971de4111bc347b1156",
+  "retrieved_at": "2026-11-30T19:14:23Z",
+  "sha256": "217d829c5664d3962a9cc067d444aad19c481f15ec5a636a1c1e3ba1841afbfb",
   "bytes": 16354,
   "redistributed": false
  },
  "shfe/2026/kx20261111.dat.gz": {
   "source_url": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261111.dat",
-  "retrieved_at": "2026-11-23T18:10:44Z",
-  "sha256": "647d35299fb655625ad4164b72e23dd6459fb3a15267a1965b96ef99c8beb1f8",
+  "retrieved_at": "2026-11-30T19:14:23Z",
+  "sha256": "517dbc76608ae63b577eb038ecc362b9d5a6c0c4c4dac0043d2dda03987e3a9a",
   "bytes": 16411,
   "redistributed": false
  },
  "shfe/2026/kx20261112.dat.gz": {
   "source_url": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261112.dat",
-  "retrieved_at": "2026-11-23T18:10:44Z",
-  "sha256": "dc859d254d1d922c57d17ed07fdae2a1eb03e84d34858b5589a9ee62d95ad55e",
+  "retrieved_at": "2026-11-30T19:14:23Z",
+  "sha256": "585384aab75121bfcd4cf93445311a231a7fe72ba446c9036200c069a1827949",
   "bytes": 16070,
   "redistributed": false
  },
  "shfe/2026/kx20261113.dat.gz": {
   "source_url": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261113.dat",
-  "retrieved_at": "2026-11-23T18:10:44Z",
-  "sha256": "bcf2786528fe739bf0be64e9818044f351d95ee4bd02082faf15ae3aa7396c5b",
+  "retrieved_at": "2026-11-30T19:14:23Z",
+  "sha256": "86fc9d445d25389628cb2a48fd8cd361665dab000fb1d3db9e93ca16f16ebe89",
   "bytes": 16052,
   "redistributed": false
  },
  "shfe/2026/kx20261116.dat.gz": {
   "source_url": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261116.dat",
-  "retrieved_at": "2026-11-23T18:10:44Z",
-  "sha256": "3c26c944505d233d981311b0d7ccf5ca9873a30d14203aaebd2842dce577c98d",
+  "retrieved_at": "2026-11-30T19:14:23Z",
+  "sha256": "8889a57f70c50444a5308beff3abc32782cef753e105e7e3f0a3ff80ab3d1cce",
   "bytes": 16358,
   "redistributed": false
  },
  "shfe/2026/kx20261117.dat.gz": {
   "source_url": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261117.dat",
-  "retrieved_at": "2026-11-23T18:10:44Z",
-  "sha256": "c427f602a2d890fa436b9c3c5f9750937e9da77fbf35e26033fd413d1c470a60",
+  "retrieved_at": "2026-11-30T19:14:23Z",
+  "sha256": "2025c5c8105a1da55dffff559a0c8f2c797860a105f8750804488de368ff78d0",
   "bytes": 16358,
   "redistributed": false
  },
  "shfe/2026/kx20261118.dat.gz": {
   "source_url": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261118.dat",
-  "retrieved_at": "2026-11-23T18:10:44Z",
-  "sha256": "d38ceb4c7e44c2b883bd98b9ad8023a1dd08a6ed4a2c0a9280eec6402c39912c",
+  "retrieved_at": "2026-11-30T19:14:23Z",
+  "sha256": "3331dd07589e006e86145bf0d3cedae98942172db7ffe322dff32b046ce6bce9",
   "bytes": 16383,
   "redistributed": false
  },
  "shfe/2026/kx20261119.dat.gz": {
   "source_url": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261119.dat",
-  "retrieved_at": "2026-11-23T18:10:44Z",
-  "sha256": "72cd0570b1b10dac507b7e0c6d8d70d237bd5a1d9a19a9c3cdc5d650d84e690c",
+  "retrieved_at": "2026-11-30T19:14:23Z",
+  "sha256": "504c5b47c635a91c11de7a78a4f7c390829540890c728dbbb04d731910a7072d",
   "bytes": 16406,
   "redistributed": false
  },
  "shfe/2026/kx20261120.dat.gz": {
   "source_url": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261120.dat",
-  "retrieved_at": "2026-11-23T18:10:44Z",
-  "sha256": "190eb5de7fd0fde3a6b580e48739e2a38e41ce6fcd0f40a1899a538114b67e59",
+  "retrieved_at": "2026-11-30T19:14:23Z",
+  "sha256": "6956b5e0f9a5e55561b8ebd749abad2f6d52125435caeefafea1c18b0d251d15",
   "bytes": 16443,
   "redistributed": false
  },
  "shfe/2026/kx20261123.dat.gz": {
   "source_url": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261123.dat",
-  "retrieved_at": "2026-11-23T18:10:44Z",
-  "sha256": "f7767261a8e27bd393d04b5a4359edbfb9da97f04c37cf2252b12b79ab17d6fe",
+  "retrieved_at": "2026-11-30T19:14:23Z",
+  "sha256": "dd0911a5abe8d93b2ca01eb97695427436a557be074b33e01b92f257363fbbb7",
   "bytes": 16458,
+  "redistributed": false
+ },
+ "shfe/2026/kx20261124.dat.gz": {
+  "source_url": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261124.dat",
+  "retrieved_at": "2026-11-30T19:14:23Z",
+  "sha256": "0b479dfce7b115eb4e2f6fb2d4fc54d8ccab9340f6d06aeef0cc0111f6a173d6",
+  "bytes": 16486,
+  "redistributed": false
+ },
+ "shfe/2026/kx20261125.dat.gz": {
+  "source_url": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261125.dat",
+  "retrieved_at": "2026-11-30T19:14:23Z",
+  "sha256": "f361cdd9d51c6275bdeefacf48514c26eab79f8a269ca02dad4c98f713768a0b",
+  "bytes": 16663,
+  "redistributed": false
+ },
+ "shfe/2026/kx20261126.dat.gz": {
+  "source_url": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261126.dat",
+  "retrieved_at": "2026-11-30T19:14:23Z",
+  "sha256": "246e6bf321e409e06a6f6c4cf43cec8e5328fd41f2914b8f95c4d4700a47436d",
+  "bytes": 16558,
+  "redistributed": false
+ },
+ "shfe/2026/kx20261127.dat.gz": {
+  "source_url": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261127.dat",
+  "retrieved_at": "2026-11-30T19:14:23Z",
+  "sha256": "2f6f135c67003b72a845be0a7e193ac38e04b00204d9b86ff36e6c2399cff9ac",
+  "bytes": 16489,
+  "redistributed": false
+ },
+ "shfe/2026/kx20261130.dat.gz": {
+  "source_url": "https://www.shfe.com.cn/data/tradedata/future/dailydata/kx20261130.dat",
+  "retrieved_at": "2026-11-30T19:14:23Z",
+  "sha256": "a3dba5cee88fc5643efa4ab4d2f26784efeedfa4fe0dfc49d9207787270f8fdc",
+  "bytes": 16123,
   "redistributed": false
  },
  "sina/HC0.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=HC0",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "18e6df502b109087216a8f6926c3d6e6fef7082c624001f6b491e84febc221cc",
-  "bytes": 369680,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "432461f85161f599c8f0c22649c84eb3fe02bf4175986d8b62692a8476e234c8",
+  "bytes": 370283,
   "redistributed": false
  },
  "sina/HC1905.json": {
@@ -44338,198 +44408,198 @@
  },
  "sina/HC2509.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=HC2509",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "466fce9be25b77d95405768d40581ac93cf4c2252cdb058ce9a7cf353b56ab5f",
   "bytes": 27425,
   "redistributed": false
  },
  "sina/HC2510.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=HC2510",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "0484f70ca0f2c0c411a82b2b48621fb073bf977862291473d088201323f7efd7",
   "bytes": 28890,
   "redistributed": false
  },
  "sina/HC2511.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=HC2511",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "0b1c6c9060f391b71fe40854cace3c4112e0dec0a8a9e329498ddfe9f2f34d24",
   "bytes": 25823,
   "redistributed": false
  },
  "sina/HC2512.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=HC2512",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "4ad69368f09fe9feb9690fb48a773353935c275d1db55bb089d4ebf0da5c25a2",
   "bytes": 24019,
   "redistributed": false
  },
  "sina/HC2601.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=HC2601",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "4926aae075aa0628272d325bba8aa3e9b9965e58469349b784270610a6c1c267",
   "bytes": 28644,
   "redistributed": false
  },
  "sina/HC2602.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=HC2602",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "876c59783d5d019cd70ef76128134068771562e65467efd2e88852e55c1548f7",
   "bytes": 26142,
   "redistributed": false
  },
  "sina/HC2603.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=HC2603",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "0d83926547b905d3eacbfc6db42c1dc73f5c8e3d9f779018f338f0f4344cefe7",
   "bytes": 25893,
   "redistributed": false
  },
  "sina/HC2604.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=HC2604",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "72f4597d29635da9f2993517c8662f6fe5448794697f6c13b9c39fa31ec0f2ae",
   "bytes": 26696,
   "redistributed": false
  },
  "sina/HC2605.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=HC2605",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "d616502806479c64388a62bd66c90e1cedd5f921354f0f10bdaec89f66a20fd7",
   "bytes": 28673,
   "redistributed": false
  },
  "sina/HC2606.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=HC2606",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "964899f0d538fd83dc84646eda2b6c4dd0bf506303031411a3af0c37ae8b8a5b",
   "bytes": 26438,
   "redistributed": false
  },
  "sina/HC2607.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=HC2607",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "50506736242ffd19720caa6bc7d0e9ecd7401378e5cf94ed1ed0e60c341f1591",
   "bytes": 27805,
   "redistributed": false
  },
  "sina/HC2608.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=HC2608",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "9b0ef8c153555e968e1dc3eb384a5182916656167bd5ad634a21291e2de179be",
   "bytes": 26326,
   "redistributed": false
  },
  "sina/HC2609.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=HC2609",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "d1b76aa877739b39381ad1bb4205581d696e3080f4844c6f9a8e4b07ab48afb3",
   "bytes": 27738,
   "redistributed": false
  },
  "sina/HC2610.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=HC2610",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "65384bec2308a5d020b11ba95a2e5165ab888ba1e2b020e414d54024e18ae5fe",
   "bytes": 28791,
   "redistributed": false
  },
  "sina/HC2611.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=HC2611",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "ee7191b52c860cb4e63fc38d58e319ee037db4bac6047674181b9b4002b65c88",
   "bytes": 27284,
   "redistributed": false
  },
  "sina/HC2612.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=HC2612",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "1694f01c86c353aaacd65dae50dcafb5ce7eb1119204393cfc1d52f894aa9004",
-  "bytes": 24474,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "2f195ea0dbe00d10cdc4fbc1a08690b36a1f3c4ddf1bf82ea0405241e57afe2e",
+  "bytes": 25051,
   "redistributed": false
  },
  "sina/HC2701.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=HC2701",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "b7333753de7976cf50035044687409398930959eca31359ff69a9c381f321eb5",
-  "bytes": 24182,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "bb1360a9cdf7cf67deaeae116e3fe46d6836ecb8a17b5380af31e3735d02df1d",
+  "bytes": 24785,
   "redistributed": false
  },
  "sina/HC2702.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=HC2702",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "dc8eb7a38c6900c331f35e3c1d464beea51623b1594e5ca8f59196e3131da07d",
-  "bytes": 17637,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "ea4d0074608a0b97590c7f4aea96ee760685c4000abd56fd9b601378e6e6c70e",
+  "bytes": 18203,
   "redistributed": false
  },
  "sina/HC2703.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=HC2703",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "37c92fb9bf9fe889ac521a1136d47910320cadd9c56ff1a005b1c91584f5744e",
-  "bytes": 18086,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "81bc0e4980f52978bee49d9d7fb03b8e8661ae024350f484ee3e79231a0d28f5",
+  "bytes": 18682,
   "redistributed": false
  },
  "sina/HC2704.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=HC2704",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "549109378a6969fa33b17379af3f4ac67723bc74b43864bc87a952cf0a3f9dd9",
-  "bytes": 15446,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "baf455017092c0453f784255105df123cfda18e2233f33d210f264f80d693153",
+  "bytes": 16010,
   "redistributed": false
  },
  "sina/HC2705.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=HC2705",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "baa23727e82198ccabf36d20404f537c74005120a716aac932303f3c9c4cd186",
-  "bytes": 14981,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "6bb3aa651080d240f21f4b650af48a9731cd2d6c8d0b6eea7377a6dec5695700",
+  "bytes": 15582,
   "redistributed": false
  },
  "sina/HC2706.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=HC2706",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "0e33fe56a581ea38315690994a337dd9b70b9d7d348637ecf118ea78974861bb",
-  "bytes": 7909,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "4549d0abe4decdd7edc227f8dd59b0119b960d4823418cc7f1ae6792486d7363",
+  "bytes": 8474,
   "redistributed": false
  },
  "sina/HC2707.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=HC2707",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "a591b2cfc34fc4cbc5c157978a1276b7603348cfde232abd25487ef06ae95771",
-  "bytes": 8219,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "80bf37bb3fb3ba9282a2b2a87b431289403a4eef5a2e571086c9661d9dd17815",
+  "bytes": 8790,
   "redistributed": false
  },
  "sina/HC2708.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=HC2708",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "e8ee1aa0a443199640df37715b554f97b7276f15240f879fe742606f581b170e",
-  "bytes": 5004,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "edeb15c718ea30ee69557caedb07547f204e1da7d91eef55aed544ff83c2cdfa",
+  "bytes": 5338,
   "redistributed": false
  },
  "sina/HC2709.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=HC2709",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "7778cf2678ee941fff1f674f1c587d880a3a8c6c0bbb93857f190737374f41a7",
-  "bytes": 3776,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "8a3d8b9077abc926f19207947034bee0f75698de0c4dd466cc6be816d23724e4",
+  "bytes": 4333,
   "redistributed": false
  },
  "sina/HC2710.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=HC2710",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "754a7f4839d9bd82bd5f39e061bdc6a6b68d561a5432b5de875db39e29bd203a",
-  "bytes": 3070,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "13d84dad01f002e0f47ae82ea58391d138644796393726682b4dab98ca6aa2ad",
+  "bytes": 3650,
   "redistributed": false
  },
  "sina/HC2711.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=HC2711",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "f586d1b82aaeca04033c96b5b7214a32b39b98cff4af6c83b9c4f84e7aa30b5c",
-  "bytes": 111,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "6f8d15faa045f640d79a9f7ad4a8325b6d95aba070aa4cd88a48e3915da60743",
+  "bytes": 444,
   "redistributed": false
  },
  "sina/I0.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=I0",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "ba33d79082757305c382f15f4faa591177c757897b6ddcc71eb3d5c98e9c131d",
-  "bytes": 368500,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "f11bc43866bbc1cc7d69c3198f34fa1cbbd1081f1d2162adef393cf4f2c88edd",
+  "bytes": 369075,
   "redistributed": false
  },
  "sina/I1905.json": {
@@ -45066,198 +45136,198 @@
  },
  "sina/I2509.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=I2509",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "ca730cea4f348d8474d0607ccb2a403ca0f3c55f538c1334476d872f46daa5cb",
   "bytes": 27225,
   "redistributed": false
  },
  "sina/I2510.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=I2510",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "b98ab6d7f03cb149090a928ebe90434d887b2266fd9820b290cfd06c0ca49812",
   "bytes": 26929,
   "redistributed": false
  },
  "sina/I2511.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=I2511",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "3e2fce52a2b8673378596bdbfe7ca3a083628454e047f5597d6b8228fd1d2b7e",
   "bytes": 26720,
   "redistributed": false
  },
  "sina/I2512.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=I2512",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "47856322a4f5ff69f9c90f9e77a8d69514517f7bcef4027d198c96bdad096638",
   "bytes": 26485,
   "redistributed": false
  },
  "sina/I2601.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=I2601",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "5d40c62302fd6e82ff3cf685fe38d6813641faa362b11725c024cc603d138f6b",
   "bytes": 27510,
   "redistributed": false
  },
  "sina/I2602.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=I2602",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "82c5958576e36092f13399ff6e41cbdc12f9961f8aa2330485037f30713118bf",
   "bytes": 26169,
   "redistributed": false
  },
  "sina/I2603.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=I2603",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "0d51cf4f19f7fbcc8998eca5f827af3e935d6c16480421555d0836a711252e67",
   "bytes": 26599,
   "redistributed": false
  },
  "sina/I2604.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=I2604",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "e09449b86a923772b415d838698858d214b0ea841e9c90d52b75d3683876cc6f",
   "bytes": 26362,
   "redistributed": false
  },
  "sina/I2605.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=I2605",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "5dd6a0e15eeb45a5aed60dbb43a3742647eeb4b0cb8a5413d494496592d6ed42",
   "bytes": 27371,
   "redistributed": false
  },
  "sina/I2606.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=I2606",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "c5bff9ba28af1b10e30da7836a6f2c4f23b1111a6eb13c730ecd6cf6ab3f00ec",
   "bytes": 26305,
   "redistributed": false
  },
  "sina/I2607.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=I2607",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "bdc0f4ba95e369d59c72b9147ef6c25b6ae2cf34e8b5fbff759f5685d326f5a6",
   "bytes": 26328,
   "redistributed": false
  },
  "sina/I2608.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=I2608",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "c7f110a7dca18a54f410adbb976fdebbb6a63443c089af3f166ea6f3b2c1421d",
   "bytes": 26150,
   "redistributed": false
  },
  "sina/I2609.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=I2609",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "696e3f4795352f881e44cdef32dccecda91478b68182f50f2eb065582742e9fe",
   "bytes": 27358,
   "redistributed": false
  },
  "sina/I2610.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=I2610",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "6af87f6c9c30add2dbbf99225efc6b38576951c17c06b2d97a8c53a4f111835a",
   "bytes": 26218,
   "redistributed": false
  },
  "sina/I2611.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=I2611",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "e314cb130b9ba746bf45dc68ff02ca7ea2eb06e57bfdb3d73f398723030849a3",
   "bytes": 26388,
   "redistributed": false
  },
  "sina/I2612.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=I2612",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "28b04e12951880ea82984c2b0d40a92292de267b60fc5e9b1892a75f8f21221b",
-  "bytes": 25293,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "04ad8d1c6c31b79e0094fdfa1e99c5ebb33bc974a182e766ccf62576b0155a2b",
+  "bytes": 25846,
   "redistributed": false
  },
  "sina/I2701.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=I2701",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "149b91030449ad11f60542934764bfd49234044c9f41cd747310ca00d50b24be",
-  "bytes": 23174,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "250444214c0b5b4c8946435f8535829f9fa531790b0c4fd59b17a7cbbd999a1a",
+  "bytes": 23749,
   "redistributed": false
  },
  "sina/I2702.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=I2702",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "648c583b6d01166825cf191c38f5b65c558d73de8c7fac277bbe1375e97bd52d",
-  "bytes": 20502,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "96a01539482ce77d0934493e4c11d32f496a64607d0e73f56089f344d735441a",
+  "bytes": 21072,
   "redistributed": false
  },
  "sina/I2703.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=I2703",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "77e99046ce8172f7517e5a54e342d54f1d34c8ebe0993d5ac6045ac599dea3e4",
-  "bytes": 18944,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "fd415d70002a38c57d3530f16171a65ea6b702ebc49357b1e0191dc60cf100d4",
+  "bytes": 19509,
   "redistributed": false
  },
  "sina/I2704.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=I2704",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "e470289f2c1549f4da892625768c0f4b5aa1e9b904274881d6b88d2cf8399253",
-  "bytes": 16492,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "9d19d07723d2fc50be71ef5a593a8972e43e8a574a6de00df434b188f6968513",
+  "bytes": 17052,
   "redistributed": false
  },
  "sina/I2705.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=I2705",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "347ff6ce871bf19886ec385ecee7a83c2211a369e9d88e06b3d31eadbd7c7a48",
-  "bytes": 14333,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "1104a4c42e0fb0053ef76157c1b4e228329eb06cc087201cc79e6af33ba0497d",
+  "bytes": 14908,
   "redistributed": false
  },
  "sina/I2706.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=I2706",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "583201a37e251b7644861bfd51200b1095d7895c91a3f65d078daf620fe83a7e",
-  "bytes": 12148,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "0025e015c013d1effbf280fb28339e9bff47b4d0472b61a2bee328b53b8feb33",
+  "bytes": 12708,
   "redistributed": false
  },
  "sina/I2707.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=I2707",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "4a3e91308beadc9ddaf49004bbfc71b4cf5d733502fcf9ccef3bc40664c1fbc1",
-  "bytes": 9814,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "14a8e7649c1e713f225afeb04fce11ae4343c2c1e048769a675bc4e8f27e6d2c",
+  "bytes": 10375,
   "redistributed": false
  },
  "sina/I2708.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=I2708",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "16ee44c1d1dabd3007301c2ba8df1160fcdad595365280c3f3df57e309d1a0fa",
-  "bytes": 7226,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "17cdbeb4655719af9075be0d5618b178d123fa565dcb5bfa5565e70200851bcc",
+  "bytes": 7785,
   "redistributed": false
  },
  "sina/I2709.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=I2709",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "80fc904b5e558cc3ac5e53478d11ed1054d78306efe30d322923ac9a54b35d78",
-  "bytes": 4906,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "826fbfca210139f2dbf0443ac228ffa4a672d61aaabbcba190afde1e1db7f27f",
+  "bytes": 5470,
   "redistributed": false
  },
  "sina/I2710.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=I2710",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "3606fa1fde664e6e5696a2fcdb6b720dba9ff33587de19b487ee7ddfc0f93f31",
-  "bytes": 2533,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "15a8d68c0d5d2daf246841f41fd94fb52905a68dba686ab288d424e4560f31db",
+  "bytes": 3088,
   "redistributed": false
  },
  "sina/I2711.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=I2711",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "3efd23c6930ba54d14a7a2502f509295833d087ec8dbb22c0da6e617cd1b2014",
-  "bytes": 659,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "0a836fb78a06f648d8b65379a1bec63b0a86841e58cc83ebfc18e18ea419ff45",
+  "bytes": 1210,
   "redistributed": false
  },
  "sina/J0.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=J0",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "29a96c533aff7cd743ba15659358c6c299cfa1a32f16d794d9e31feefbf46bc0",
-  "bytes": 448438,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "eaa7967b0ccb1df3dd57d04ab6bdc2dfc4f8c7c3421dfd4a000f6e9b785cb43f",
+  "bytes": 449028,
   "redistributed": false
  },
  "sina/J1905.json": {
@@ -45794,191 +45864,198 @@
  },
  "sina/J2509.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=J2509",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "fd2e97f573f412d609ee1a765915f024baf8dd53835d1a404808db06d75e462e",
   "bytes": 26880,
   "redistributed": false
  },
  "sina/J2510.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=J2510",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "71318c2f9a7d8dbca7173df48d3ac38fa9c48302ec8c1d861280914403a5f8a8",
   "bytes": 15606,
   "redistributed": false
  },
  "sina/J2511.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=J2511",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "c893d555270b8111dffd54ce130ed94b35ea02d52a4c1cffefd5d4f229950018",
   "bytes": 17253,
   "redistributed": false
  },
  "sina/J2512.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=J2512",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "34742f2f8464bbe41139508c11c15c4ab4314b3c9513e1364265b0551625e5c0",
   "bytes": 17607,
   "redistributed": false
  },
  "sina/J2601.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=J2601",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "264129d00c531459b557e5425b78b90d486c7af8c6367aa3cb5eb69f1814f8d1",
   "bytes": 26633,
   "redistributed": false
  },
  "sina/J2602.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=J2602",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "29f9b3a7d920db5e8f5917527f972365a715d735901f4bd41b343f96dfd55478",
   "bytes": 19262,
   "redistributed": false
  },
  "sina/J2603.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=J2603",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "d0bb6bc21cd2209436013a06b1f68c72a4e2809ec7822d4f97ab5b608b8fb4aa",
   "bytes": 15496,
   "redistributed": false
  },
  "sina/J2604.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=J2604",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "8ef4396ce3d519c5a7ae58ea361ed06b8c2def6d2b0a048db155d0eb4d9723f9",
   "bytes": 14534,
   "redistributed": false
  },
  "sina/J2605.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=J2605",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "575e936e26967dc75b36d513265de541fecb4c766395cc28e231e4962d2b4505",
   "bytes": 27706,
   "redistributed": false
  },
  "sina/J2606.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=J2606",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "c94cf5251337238201b98346d1ad4c7306790286af5dc8c83413d271d4579220",
   "bytes": 17249,
   "redistributed": false
  },
  "sina/J2607.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=J2607",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "094e3b44029d23b8c1319216211ddf123c3ecc57dd39d6f0c56cfc3aa878e6de",
   "bytes": 15802,
   "redistributed": false
  },
  "sina/J2608.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=J2608",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "95f299703cc686ddfdea693df3b9b210575b251a2ce9f0e2c416b80ee9c4920c",
   "bytes": 15450,
   "redistributed": false
  },
  "sina/J2609.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=J2609",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "14ac22055d4154bc94a0febfd3fe2a86b4661aaee87149c29a4142f5c9d82801",
   "bytes": 27659,
   "redistributed": false
  },
  "sina/J2610.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=J2610",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "e1d497aec9ecb5dbea72026410a234add2716c03680f0376e215605183217e6d",
   "bytes": 19254,
   "redistributed": false
  },
  "sina/J2611.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=J2611",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "7731a7efe7c6206aa57e1c200ee2bd5d5abd168eb09e22c9071a5c1261a99c21",
   "bytes": 16068,
   "redistributed": false
  },
  "sina/J2612.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=J2612",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "121dfc39653beda9d02512c1026b414be3482648976e27acb89b50ec8806d5cd",
-  "bytes": 18188,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "1d35bba0daf9465c8c81f41a5a7905e281dc3e253a16ffc6131055139633fba6",
+  "bytes": 18745,
   "redistributed": false
  },
  "sina/J2701.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=J2701",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "889d6d2fb25fb7a3aa0d725ab83866ebd984c7cd1b7805ca480a2f6df9e3d6d0",
-  "bytes": 23693,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "a42bce398ab01a5ef4ad2a128a37cfd4f6ff5ad7dd0ed13d68471fd9c32497e9",
+  "bytes": 24283,
   "redistributed": false
  },
  "sina/J2702.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=J2702",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "df3f212363beb92545f4fe33f7864193b0f9de50783174ebe0faa6e2eeede69c",
-  "bytes": 14668,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "c4120d3183b9d928f6006690f5c206e1953f796f09e4a9130a047416b9b02b92",
+  "bytes": 15244,
   "redistributed": false
  },
  "sina/J2703.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=J2703",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "91770270624231a99a59f0b4e4ba412dccb94bb9d5ea0eb3bfd4157bd80435b2",
-  "bytes": 12582,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "fc8dcc0960450fc90a54c4dd94bc90a539e28ec07d5af7fab99d5ea89150d478",
+  "bytes": 13154,
   "redistributed": false
  },
  "sina/J2704.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=J2704",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "e8b48d4a54d218340f8ae02f6fdcab2e0700d80c438eab3cda1c3e1191187234",
-  "bytes": 10624,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "0e436ba384518f4a4f08f3a2de4fc6487651306dcdb505997ed7a02736a15967",
+  "bytes": 11197,
   "redistributed": false
  },
  "sina/J2705.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=J2705",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "a12c4c99d5336cdbc4d4c1ead712899a38ce1568b2fbcc32d2052f899abb474b",
-  "bytes": 14280,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "d3b899016053e07e17f9d981c07bc4a55fc10e9e5dc357c81c47c2ce347ac304",
+  "bytes": 14862,
   "redistributed": false
  },
  "sina/J2706.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=J2706",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "3cf87daa65fec4b8a67112aed8b7bc859a259545ca9a44e2b8095233ed909109",
-  "bytes": 6420,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "fb7a90e1a0ad372d09fb8a6ce876aa8085cb95dfe3bca0bb47e9c0be489c0723",
+  "bytes": 6984,
   "redistributed": false
  },
  "sina/J2707.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=J2707",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "80e9a2bda8b084299a6f7d91199c70362911aa16ce27c6e28c561d297a1954eb",
-  "bytes": 2754,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "8ea84cc5208db9b925401b04b94d4caeb9f7e0f4aeff7ac97bb5f9f43edfbee1",
+  "bytes": 3084,
   "redistributed": false
  },
  "sina/J2708.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=J2708",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "7debc9f968c432f59d2ecf1f03bd0de9a91800d794410b04af5339bddc6b389c",
-  "bytes": 2986,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "224f7a97bfaf28621cf5b52b7a76fbb2ff2886ad85c2d0a5ee13f6b2d4bb7d4b",
+  "bytes": 3426,
   "redistributed": false
  },
  "sina/J2709.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=J2709",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "f290049705419eba034efde4cf00592a2c1c61c65337c9dfc1dbcc62d960095a",
-  "bytes": 3109,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "58e765933ecb5bb60f07283a7d161e80b570ef4801f580568292a40823bd32a6",
+  "bytes": 3668,
   "redistributed": false
  },
  "sina/J2710.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=J2710",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "97f1258960a0c30b3d35c7d7c997e498adcccfd44c470ae0aa5793dd09de8b14",
-  "bytes": 882,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "e23ee2c697ea511b421d953e45a46f0b83dac0b1b8879c9a744c98bbac3326c4",
+  "bytes": 992,
+  "redistributed": false
+ },
+ "sina/J2711.json": {
+  "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=J2711",
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "fe322cc53c380be113b186402a0d32bfaabee1d2978cc0dc5f3aebf3b7849523",
+  "bytes": 221,
   "redistributed": false
  },
  "sina/JM0.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=JM0",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "a117f3992fa4b69505eaf101670f8b020d85748422c7a59d23b9cc18fcaee90e",
-  "bytes": 392026,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "4039bc3fa596494baf32c86f610a87b31b6fdff478cf50e8447ede5f0e0b93ad",
+  "bytes": 392626,
   "redistributed": false
  },
  "sina/JM1905.json": {
@@ -46515,198 +46592,198 @@
  },
  "sina/JM2509.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=JM2509",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "df485a206ec4a9886ad24874596cf42f7e8f78c8163d9eb21b491f29ecda2489",
   "bytes": 27897,
   "redistributed": false
  },
  "sina/JM2510.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=JM2510",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "572114fc9489437c872b9f2217a26365c099986eeb8ed321f79b7fdd6c724e95",
   "bytes": 24626,
   "redistributed": false
  },
  "sina/JM2511.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=JM2511",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "3eb557300c3c25c5dacd26b9fd3ebb5da0ef1d58bd0658fa4c8279ad05992ba2",
   "bytes": 24589,
   "redistributed": false
  },
  "sina/JM2512.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=JM2512",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "d17deceb002e61b0350e17eeabb3a7f7067a2afa28660417acf454fdcb2945c0",
   "bytes": 26569,
   "redistributed": false
  },
  "sina/JM2601.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=JM2601",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "50f8b7fce8521ca82784ac65786fdfb6e9b3012bb1b96ef9404c251c2fc8bf97",
   "bytes": 28372,
   "redistributed": false
  },
  "sina/JM2602.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=JM2602",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "f1f6c136de151a3035ece38a341719aeb89b627fb6a34f400d1e6cd3db65bb49",
   "bytes": 25581,
   "redistributed": false
  },
  "sina/JM2603.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=JM2603",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "45100705a5baecff0f8395d873788de59220495c4460f224cf64277b86726fed",
   "bytes": 26190,
   "redistributed": false
  },
  "sina/JM2604.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=JM2604",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "eb32048b4834d22d35ea9e370c6f3ad48287b2d997f89362746191debf5c16a7",
   "bytes": 26479,
   "redistributed": false
  },
  "sina/JM2605.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=JM2605",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "49bb28fb3ef28d47bd423e309fb1080d2bb42999ef0b4766685defce002752b2",
   "bytes": 28224,
   "redistributed": false
  },
  "sina/JM2606.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=JM2606",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "58bf88670527691ab59b1eac1b1a8fe727cd4bee1ee389fee1d1efb8e8b6e6de",
   "bytes": 27168,
   "redistributed": false
  },
  "sina/JM2607.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=JM2607",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "42f0fe21c4d3f13cdb1a4b137679b888252f06b209e9b6769d7232c57f7a546d",
   "bytes": 27416,
   "redistributed": false
  },
  "sina/JM2608.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=JM2608",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "3dcd5d8b5364ed3710bda9ca087b1a3404861857a0cf9086dd7c9c53fcd87e36",
   "bytes": 27632,
   "redistributed": false
  },
  "sina/JM2609.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=JM2609",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "2ded4ee0ccab4acde51e0abf679996f8b4161f3623a92924a3b909f86bc6c552",
   "bytes": 28686,
   "redistributed": false
  },
  "sina/JM2610.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=JM2610",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "813ac4dbb236a971222e856644a945c9c5ba8052767e64216cfd7a32effc4d64",
   "bytes": 27765,
   "redistributed": false
  },
  "sina/JM2611.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=JM2611",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "e9ccee3b4719ec380c6d36fa7e3b405bd0cab0984bd40b0f4c448f06b2d305ec",
   "bytes": 27389,
   "redistributed": false
  },
  "sina/JM2612.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=JM2612",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "470e2c9d207594697495116e9c69f4c60a820344c0b2d482ec738839573d86c3",
-  "bytes": 26274,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "97bf1ccb6f6494634be2e46f3b8d85a547ea1b0cf77be9e63f21ac6958656e49",
+  "bytes": 26853,
   "redistributed": false
  },
  "sina/JM2701.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=JM2701",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "fcb1bd78306ea4c7bb64841d19bfc22d3a7f659acf5ac58a6bab89a5a0c73330",
-  "bytes": 24213,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "ba0ffc221bf4974e8671730249ae4116974dfba1d0c369f80afabca4328b964d",
+  "bytes": 24813,
   "redistributed": false
  },
  "sina/JM2702.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=JM2702",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "44736ab99504c1d1e91d7b7cb1c87d46ed9a523aba326056cff36a7f1118ef57",
-  "bytes": 21169,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "f9fdd15fdae6c168e3dc870d9080ebefb25e0d97fa8f67fed6cdb156fb0251dd",
+  "bytes": 21758,
   "redistributed": false
  },
  "sina/JM2703.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=JM2703",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "b0dddb846a0ea243b478892c5ce2714f38a61f4d7d07d97c47e1a305b8b304f2",
-  "bytes": 19498,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "e1aeb495a75b9fd2fee8719b89c09af51ea4ef32333f81b92b96e7396f03f6a9",
+  "bytes": 20085,
   "redistributed": false
  },
  "sina/JM2704.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=JM2704",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "acb0ec66fa5e0aca45a6d932cae855a5386d9c54b2b55b539cf33388ba6e3cca",
-  "bytes": 16748,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "88fd2da04df83c86fd128eef7b75b65a3151ead84cd8cf7d9a42e4e6898e6ca4",
+  "bytes": 17333,
   "redistributed": false
  },
  "sina/JM2705.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=JM2705",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "0d88b327eab4eabac54451958dcb4de6d3464c5cf84c5b73e9724e0b921991ea",
-  "bytes": 14931,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "c2d0eaa202d5f7bc1d00ec1f8f138e1bb0c9d66aa85f40a8933885aa4ca09193",
+  "bytes": 15530,
   "redistributed": false
  },
  "sina/JM2706.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=JM2706",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "4b86d3b3395214c77ddac67e9f58ecf5cae353d46d6bcfe54805f9f54cc13af0",
-  "bytes": 12307,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "14e71e5e3ef2e906187a6e81e65bfda245fcbd012e6e75121b13e1f4d8c83f0b",
+  "bytes": 12884,
   "redistributed": false
  },
  "sina/JM2707.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=JM2707",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "67df03bf8285caaa6471e468ceb4610216cebf3ff950775e7feb915a7a3e58b5",
-  "bytes": 9790,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "ec3eef32148d95929894de08fda22aadafd8e86d041762c6ebcdfeefea347d75",
+  "bytes": 10355,
   "redistributed": false
  },
  "sina/JM2708.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=JM2708",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "cd2610b0938f2e09bd94f0cbbf259e07b7e0ee0d6aa00ced8d306d40a5f4c18b",
-  "bytes": 7210,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "cd3cfc2f3cb82e18d0c9558ef7d6fe141e8b8cef99a70bbbaf385c15c4dac0b1",
+  "bytes": 7775,
   "redistributed": false
  },
  "sina/JM2709.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=JM2709",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "68a5637c72bf45295b1ae57e85ecb1329eaaf686667e847aad9076b129e7b0ad",
-  "bytes": 5048,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "e41825e72206804ea12b7be90c4cda3d4e27502ba46b74fe2c00c66a27a49517",
+  "bytes": 5628,
   "redistributed": false
  },
  "sina/JM2710.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=JM2710",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "d7ab600dd3a15c3b3a6c50a1802e5d1cffff73532ac119d9ec7055569abc8e0f",
-  "bytes": 2562,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "c2f19b9d47cbaa062a3659958a1e21982a10abf4c3a8022c819173a4bfd98ca3",
+  "bytes": 3121,
   "redistributed": false
  },
  "sina/JM2711.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=JM2711",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "6a1732de4811ad786fa7e7cf1d5058ae5e1e00fd34fdde43b3e11e42b8b2258a",
-  "bytes": 551,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "39e5dddc78aa1f037585cb838a6455bcff953484096637e399160a91be2b5036",
+  "bytes": 1105,
   "redistributed": false
  },
  "sina/RB0.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=RB0",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "bd7a7dfdec4c2076d61ef0fa68b9bb5b8da7384352f97447461237009b1effda",
-  "bytes": 520308,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "9bf0e5b152878b9d3d320e252cd02b43ad179b52fef22cf6a4fd9a9aeaf09406",
+  "bytes": 520913,
   "redistributed": false
  },
  "sina/RB1905.json": {
@@ -47243,191 +47320,191 @@
  },
  "sina/RB2509.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=RB2509",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "943e227f97ebb2529a1356cc15e39f3bb1183031fdd249e3af9edd835bd4b902",
   "bytes": 28061,
   "redistributed": false
  },
  "sina/RB2510.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=RB2510",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "31a5b49b0b6f960b9fdaa215287909b1942eca8080bf4eda227bb45544bf93c1",
   "bytes": 29132,
   "redistributed": false
  },
  "sina/RB2511.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=RB2511",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "d94cc29e5f0c29d96dac40c149f78ff62ad619310739bb2131522fa1bc665547",
   "bytes": 28364,
   "redistributed": false
  },
  "sina/RB2512.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=RB2512",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "867289d6e9e91e4f5e21892330b5926a724e61559ea251fd98e2121ca2db534b",
   "bytes": 27155,
   "redistributed": false
  },
  "sina/RB2601.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=RB2601",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "7084ad01d2a3cf05dc12949a5421baf0113cdf883cb2a12dd4d913d2624dea77",
   "bytes": 28834,
   "redistributed": false
  },
  "sina/RB2602.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=RB2602",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "8f1457c8dbd7702feef5ac2e178ac2485b1c91b83685d8b6061541c26361ce19",
   "bytes": 27706,
   "redistributed": false
  },
  "sina/RB2603.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=RB2603",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "30408c66b8c81e1229cce21e565b3d4ecf6e7f42304013ead6af1bf9eea28ba4",
   "bytes": 28214,
   "redistributed": false
  },
  "sina/RB2604.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=RB2604",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "a56cb78333f773fc9b4cd41cb3e8fa77c0f212729c825d9650bf5124d9aa29a7",
   "bytes": 27306,
   "redistributed": false
  },
  "sina/RB2605.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=RB2605",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "3e444f88fe2d2b051f7cf09a238f8d01250dac15ce63c2317a25e0a5c0c4c195",
   "bytes": 28822,
   "redistributed": false
  },
  "sina/RB2606.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=RB2606",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "5d851ae78ae29e91b6c195291afa2e5a4a073e3780c168a5cf0037670ea0a47c",
   "bytes": 27144,
   "redistributed": false
  },
  "sina/RB2607.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=RB2607",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "ddf17b032286a165678e473344b55f9787a75cb231257d0d6c033fa01839ca54",
   "bytes": 28373,
   "redistributed": false
  },
  "sina/RB2608.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=RB2608",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "62ecda9fe659d7f6d30f27c97770ddba40a27ebb816fb60b334e382232daec65",
   "bytes": 27257,
   "redistributed": false
  },
  "sina/RB2609.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=RB2609",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "4cbab5d68bf913ef9d62d5326816d106197dd483bf71cf27bfea4dd6969c619a",
   "bytes": 28175,
   "redistributed": false
  },
  "sina/RB2610.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=RB2610",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "8153593325d2661e4f165973fdfb5e01a6fc2e503f3500dd7c2bee1c59bdef6f",
   "bytes": 28898,
   "redistributed": false
  },
  "sina/RB2611.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=RB2611",
-  "retrieved_at": "2026-11-23T18:10:14Z",
+  "retrieved_at": "2026-11-30T19:13:58Z",
   "sha256": "e96f589760fb2e81507a0eb2de8639447a0ae24d885238ece099390fbf075873",
   "bytes": 27419,
   "redistributed": false
  },
  "sina/RB2612.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=RB2612",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "6921581f02ac8c064b298857928c867247282ea7d325eaad1fa481cd08e98deb",
-  "bytes": 25879,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "6add0c92993ec59f4d0ad3014fcbc9dac1e082409d568ba7b58891b8e3c3d732",
+  "bytes": 26456,
   "redistributed": false
  },
  "sina/RB2701.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=RB2701",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "7c0ed21a8139472721cb22406b5660cc9208c1d594769e6dfde792fb1bc33eca",
-  "bytes": 24345,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "51758525e06e35f9c087d5d8ba1c873ec9b24aad28f0f4708e477065aea17df5",
+  "bytes": 24949,
   "redistributed": false
  },
  "sina/RB2702.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=RB2702",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "8a3d42c3da1eec0bddc3a8ff27880cf92afca2df2f365b828ad8df38cffc231a",
-  "bytes": 20759,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "9effbb8239e64f17b9834995d6e41baa9f177d823e0e690d41c98c6c0ca117e0",
+  "bytes": 21337,
   "redistributed": false
  },
  "sina/RB2703.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=RB2703",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "7b5e902d36a60eed3602574012ebefb98e32e0817533b2a55a444342736e59c7",
-  "bytes": 19640,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "bf146048d359d7ef47669fb435e659ea64088913a886bc5febeed92364e783f2",
+  "bytes": 20237,
   "redistributed": false
  },
  "sina/RB2704.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=RB2704",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "5352fb3f50897e4aa8830a945861fd96a6f055bbe9297758d9a04d534323be9c",
-  "bytes": 16981,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "d389624aa965111d5bed37baec47d70a3c625060dd92b8e4a0cf849423cdc32e",
+  "bytes": 17562,
   "redistributed": false
  },
  "sina/RB2705.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=RB2705",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "70d26ddccb1554343d1b58df1fce2d403bc0701e9760815eb80bbcb90cbc70a1",
-  "bytes": 15169,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "c9c5e2f60b11da0bc13a589bb9dae283e395ccb16c1fa6492b2ccaa645ac23b6",
+  "bytes": 15772,
   "redistributed": false
  },
  "sina/RB2706.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=RB2706",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "b481ad6211c0b05d532b4e7652055de1b475253e86f2b35c025e631ae3b54f8f",
-  "bytes": 12114,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "ca4a7d5794ef9c189cf52768f41662da715de89c9f7127f5f29abd0b3cf3cd59",
+  "bytes": 12684,
   "redistributed": false
  },
  "sina/RB2707.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=RB2707",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "cf5e36272abb94cb7227f5426213df5733bb2798b9aa103f9d81270988e30355",
-  "bytes": 9882,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "85c0b60ea45e448952f97438c59a4771d9aceca096ea55510077da79dc7e12f6",
+  "bytes": 10462,
   "redistributed": false
  },
  "sina/RB2708.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=RB2708",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "0753f297fc1bb9cd52e2793846a2136202a7dd9bd1ae43d11f81b44ed5365fd5",
-  "bytes": 7105,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "183e8988f26dee3bb5ccf41dea6d8e7eb32cbf3e935a5043f3e409a49f982d60",
+  "bytes": 7669,
   "redistributed": false
  },
  "sina/RB2709.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=RB2709",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "ec05d26ab21265c434a0a8c38ab64d231c7241956cff37f5c4e5267a0d557603",
-  "bytes": 4865,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "59536331ed2f7a6a03a5784900c36da2a22b6f2d45bfcd816bebfa12c7d76764",
+  "bytes": 5434,
   "redistributed": false
  },
  "sina/RB2710.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=RB2710",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "bc2b4e3bc160d700eecbd37a07f513dc565fb73b4ca1193478836e90dda4d963",
-  "bytes": 3095,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "2a01828dbea58d51f4fd95513770e5fc236b0ab6b8c6fc83f41f605f04f6653b",
+  "bytes": 3676,
   "redistributed": false
  },
  "sina/RB2711.json": {
   "source_url": "https://stock2.finance.sina.com.cn/futures/api/jsonp.php/var%20_X=/InnerFuturesNewService.getDailyKLine?symbol=RB2711",
-  "retrieved_at": "2026-11-23T18:10:14Z",
-  "sha256": "2da77a55711bd14ab0eb6d93eb1fb2ba625c8a54205eb0430cd1b63cc6680515",
-  "bytes": 443,
+  "retrieved_at": "2026-11-30T19:13:58Z",
+  "sha256": "fb89f698f79d94d763796c306577d085fb575ce943184146d5012ce76a879c2f",
+  "bytes": 1002,
   "redistributed": false
  },
  "wits/chn_260111_1992.html": {
@@ -47680,24 +47757,24 @@
  },
  "wits/chn_260111_2023.html": {
   "source_url": "https://wits.worldbank.org/trade/comtrade/en/country/CHN/year/2023/tradeflow/Imports/partner/ALL/product/260111",
-  "retrieved_at": "2026-11-23T18:08:28Z",
-  "sha256": "f9e7ef62c440c62016f26f66c2283c9872c76e20eee8cdb886927493049407a1",
+  "retrieved_at": "2026-11-30T19:12:20Z",
+  "sha256": "d4dcc1c713c7f69409ab889854abf4af88f7f87762659f377f0915b45276c72c",
   "bytes": 61846,
   "redistributed": false,
   "note": "UN Comtrade via WITS, China imports HS 260111"
  },
  "wits/chn_260111_2024.html": {
   "source_url": "https://wits.worldbank.org/trade/comtrade/en/country/CHN/year/2024/tradeflow/Imports/partner/ALL/product/260111",
-  "retrieved_at": "2026-11-23T18:08:30Z",
-  "sha256": "cd2545b37ef2c885766f7866a06c13351eb9ff505cf4c678bfd08977c997c225",
+  "retrieved_at": "2026-11-30T19:12:22Z",
+  "sha256": "f72c633fffb2bd2ef386cd0148a6ffb90bc98d62226c5ad2e77a266a2007f1b2",
   "bytes": 64617,
   "redistributed": false,
   "note": "UN Comtrade via WITS, China imports HS 260111"
  },
  "wits/chn_260111_2025.html": {
   "source_url": "https://wits.worldbank.org/trade/comtrade/en/country/CHN/year/2025/tradeflow/Imports/partner/ALL/product/260111",
-  "retrieved_at": "2026-11-23T18:08:32Z",
-  "sha256": "88dd1b3b9ac7f8c907cc376bd666a060f4761421bae73cf06f3192ca6abad4a4",
+  "retrieved_at": "2026-11-30T19:12:25Z",
+  "sha256": "d748777d73074e4d9cdc1669cd58e3653820d76d9ccebb7aac2941a83c6f999e",
   "bytes": 67914,
   "redistributed": false,
   "note": "UN Comtrade via WITS, China imports HS 260111"
@@ -47952,31 +48029,31 @@
  },
  "wits/chn_260112_2023.html": {
   "source_url": "https://wits.worldbank.org/trade/comtrade/en/country/CHN/year/2023/tradeflow/Imports/partner/ALL/product/260112",
-  "retrieved_at": "2026-11-23T18:08:29Z",
-  "sha256": "a0ca59c8d8d72bb9b599ea59a0f94ada613432beefed628cae9ad073de949a9c",
+  "retrieved_at": "2026-11-30T19:12:21Z",
+  "sha256": "72d20e5a42e8ad4b75896a3423d205ba845f61c851778b8fef0f3ca233b08f36",
   "bytes": 38607,
   "redistributed": false,
   "note": "UN Comtrade via WITS, China imports HS 260112"
  },
  "wits/chn_260112_2024.html": {
   "source_url": "https://wits.worldbank.org/trade/comtrade/en/country/CHN/year/2024/tradeflow/Imports/partner/ALL/product/260112",
-  "retrieved_at": "2026-11-23T18:08:31Z",
-  "sha256": "b191801a59b7431fa7e288d8cc9ff376f532bd728788819c85935a3156502b94",
+  "retrieved_at": "2026-11-30T19:12:24Z",
+  "sha256": "1f2b0e4cadc692d7218ecef6c8ae1e57384400f3bf904b5ba4ea0d0f553c18be",
   "bytes": 41300,
   "redistributed": false,
   "note": "UN Comtrade via WITS, China imports HS 260112"
  },
  "wits/chn_260112_2025.html": {
   "source_url": "https://wits.worldbank.org/trade/comtrade/en/country/CHN/year/2025/tradeflow/Imports/partner/ALL/product/260112",
-  "retrieved_at": "2026-11-23T18:08:33Z",
-  "sha256": "30cebf2325faab1daed6209318013845c2bdb5831e7c81a63abb4ae939ed2037",
+  "retrieved_at": "2026-11-30T19:12:26Z",
+  "sha256": "77d4ce5ce4813808d1eef4e605b02011d42df2ac423422ca9505ad330c783ccb",
   "bytes": 40298,
   "redistributed": false,
   "note": "UN Comtrade via WITS, China imports HS 260112"
  },
  "worldbank/CMO-Historical-Data-Monthly.xlsx": {
   "source_url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
-  "retrieved_at": "2026-11-23T18:06:45Z",
+  "retrieved_at": "2026-11-30T19:10:48Z",
   "sha256": "3c8d9d8dbb48342fdbf24777c39a8ce8964cc2fd0958f72f6779e6e4ad99cde2",
   "bytes": 587760,
   "redistributed": true,
